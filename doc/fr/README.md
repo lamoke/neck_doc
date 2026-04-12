@@ -11,15 +11,15 @@ Le but est de fournir un outil facilitant l'apprentissage des gammes et des arp�
 > Exemple: Apprendre la gamme à 7 notes après avoir appris la gamme pentatonique. On peut mettre en exergue les notes supplémentaires.
 
 
-## Pourquoi cet outil est unique?
+## Pourquoi cet outil est-il unique?
 
-Il permet de superposer des groupes de notes. Pour l'exemple, examinons le cas d'un morceau en la mineur. Lors du passge du cinquième degré vers le premier (accord mi 7 vers la mineur), il est opporun de souligner la tension du cinquième degré puis la résolution sur le premier degré. Un moyen de le faire est de jouer l'arpège diminué un demi-ton en dessous de la tonalité. Pourquoi ça marche?
+Il permet de superposer des gammes/arpèges. Pour l'exemple, examinons le cas d'un morceau en la mineur. Lors du passge du cinquième degré vers le premier (accord mi 7 vers la mineur), il est opportun de souligner la tension du cinquième degré puis la résolution sur le premier degré. Un moyen de le faire est de jouer l'arpège diminué un demi-ton en dessous de la tonalité. Pourquoi ça marche?
 
-<img src="media/VI1.jpg" width="1200">
+![VI1](media/VI1.svg)
 
 Les notes de l'aprège diminué sont inclues dans la gamme mineure donc ça sonne. Mais en quoi cela souligne t'il une tension? On remarque que les notes communes ne sont ni la tonique, ni la quinte, ni la tierce de la tonalité. Donc pas de résolution mais plutôt une sensation éthérée. Examinons par rapport au cinquième degré 7 (mi 7).
 
-<img src="media/VI2.jpg" width="1200">
+![VI2](media/VI2.svg)
 
 Les notes de l'aprège diminué sont inclues dans l'accord mi 7 à l'exception de la tonique (décalage d'un demi-ton). L'utilisation de l'arpège diminué est donc cohérent avec l'accord tout en créant une tension instense avec la tonique de mi 7.
 
@@ -36,7 +36,7 @@ Les notes de l'aprège diminué sont inclues dans l'accord mi 7 à l'exception d
 
 <img src="media/instrSettings.jpg" width="600">
 
-- `Menu/Accordage/Créer` (ou raccourci clavier `Alt+A` puis `Alt+C`) pour créer un nouvel accordage avec la possibilité de l'attribuer à un instument existant ou à un nouveau.
+- `Menu Accordage->Créer` (ou raccourci clavier `Alt+A` puis `Alt+C`) pour créer un nouvel accordage avec la possibilité de l'attribuer à un instument existant ou à un nouveau.
 
 <img src="media/instrCreation.jpg" width="500">
 
@@ -77,9 +77,9 @@ Les notes de l'aprège diminué sont inclues dans l'accord mi 7 à l'exception d
 - Sélection de la [couleur du texte](#couleurs-du-manche). *Si la couleur sélectionnée est `Aucune`, pas de texte à l'intérieur des empreintes.*
 - Sélection parmi de multiples gammes et arpèges.
 
-<img src="media/selectPanel.jpg" width="1200">
+![selectPanel](media/selectPanel.svg)
 
-- `Menu/Groupe de notes/Créer` (ou raccourci clavier `Alt+G` puis `Alt+C`) pour créer une nouvelle gamme ou un nouvel arpège avec la possibilité de l'attribuer à une catégorie existante ou à une nouvelle.
+- `Menu Gamme/Arpège->Créer` (ou raccourci clavier `Alt+G` puis `Alt+C`) pour créer une nouvelle gamme ou un nouvel arpège avec la possibilité de l'attribuer à une catégorie existante ou à une nouvelle.
 
 <img src="media/intervalCreation.jpg" width="700">
 
@@ -145,13 +145,13 @@ Lorsque le pointeur de la souris se trouve au dessus de l'image du manche:
 ### Préférences
 Afin de ne pas reparamétrer à chaque ouverture, certains réglages peuvent être enregistrés dans les préférences.
 
-- `Menu/Préférences` (ou raccourci clavier `Alt+P`).
+- `Menu Préférences` (ou raccourci clavier `Alt+P`).
 
 <img src="media/preferences.jpg" width="800">
 
 
 ### Langues
 
-- `Menu/Langues` (ou raccourci clavier `Alt+L` puis `Alt+1ère lettre de la langue`).
+- `Menu Langues` (ou raccourci clavier `Alt+L` puis `Alt+1ère lettre de la langue`).
 - Anglais et Français disponibles nativement.
 - Possibilité d'importer d'autres langues. *En 2025, Allemand et Espagnol disponibles [ici](https://github.com/lamoke/neck/tree/OM/dev/Extra_languages)*

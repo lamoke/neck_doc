@@ -12,13 +12,13 @@ The goal is to provide a tool that makes learning scales and arpeggios easier.
 
 ## Why is this tool unique?
 
-It allows overlapping groups of notes. As an example, let’s examine the case of a score in A minor. When moving from the fifth degree to the first (E7 chord to A minor), it is appropriate to emphasize the tension of the fifth degree and then the resolution on the first degree. One way to do this is to play the diminished arpeggio one semitone below the tone. Why does this work?
+It allows overlapping scale and/or arpeggios. As an example, let’s examine the case of a score in A minor. When moving from the fifth degree to the first (E7 chord to A minor), it is appropriate to emphasize the tension of the fifth degree and then the resolution on the first degree. One way to do this is to play the diminished arpeggio one semitone below the tone. Why does this work?
 
-<img src="media/VI1.jpg" width="1200">
+![VI1](media/VI1.svg)
 
 The notes of the diminished arpeggio are included in the minor scale, so it sounds right. But how does it emphasize tension? We can see that the common notes are neither the tonic, nor the fifth, nor the third of the tone. So there is no resolution, but rather an ethereal feeling. Let’s examine this in relation to the dominant seventh (E7).
 
-<img src="media/VI2.jpg" width="1200">
+![VI2](media/VI2.svg)
 
 The notes of the diminished arpeggio are included in the E7 chord, except for the tonic (shifted by one semitone). Using the diminished arpeggio is therefore consistent with the chord while creating strong tension with the tonic of E7.
 
@@ -34,7 +34,7 @@ The notes of the diminished arpeggio are included in the E7 chord, except for th
 
 <img src="media/instrSettings.jpg" width="600">
 
-- `Menu/Tuning/Create` (or keyboard shortcut `Alt+T` then `Alt+C`) to create a new tuning, with the option to assign it to an existing instrument or a new one.
+- `Menu Tuning->Create` (or keyboard shortcut `Alt+T` then `Alt+C`) to create a new tuning, with the option to assign it to an existing instrument or a new one.
 
 <img src="media/instrCreation.jpg" width="500">
 
@@ -74,9 +74,9 @@ The notes of the diminished arpeggio are included in the E7 chord, except for th
 - Selection of the [text color](#neck-colors). *If the selected color is `None`, no text is displayed inside the fingerprints.*
 - Selection among multiple scales and arpeggios.
 
-<img src="media/selectPanel.jpg" width="1200">
+![selectPanel](media/selectPanel.svg)
 
-- `Menu/Note Group/Create` (or keyboard shortcut `Alt+N` then `Alt+C`) to create a new scale or arpeggio, with the option to assign it to an existing or a new category.
+- `Menu Scale/Arpeggio->Create` (or keyboard shortcut `Alt+N` then `Alt+C`) to create a new scale or arpeggio, with the option to assign it to an existing or a new category.
 
 <img src="media/intervalCreation.jpg" width="700">
 
@@ -144,12 +144,12 @@ When the mouse pointer is over the neck image:
 
 To avoid reconfiguring everything on each launch, some settings can be saved in preferences.
 
-- `Menu/Preferences` (or keyboard shortcut `Alt+P`).
+- `Menu Preferences` (or keyboard shortcut `Alt+P`).
 
 <img src="media/preferences.jpg" width="600">
 
 ### Languages
 
-- `Menu/Languages` (or keyboard shortcut `Alt+L` then `Alt+first letter of the language`).
+- `Menu Languages` (or keyboard shortcut `Alt+L` then `Alt+first letter of the language`).
 - English and French are available natively.
 - Ability to import other languages. *In 2025, German and Spanish are available [here](https://github.com/lamoke/neck/tree/OM/dev/Extra_languages).*
